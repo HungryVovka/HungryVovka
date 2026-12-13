@@ -156,10 +156,3 @@ It's a cool website where you face challenges and you get leveled by how good yo
      <img src="https://www.codewars.com/users/HungryVovka/badges/large">
   </a>
 </p>
-
-<p>
-<a href="https://gitstats.me/HungryVovka" target="_blank">
-  <img height="180em" alt="HungryVovka's github stats" src="https://github-readme-stats-eight-theta.vercel.app/api?username=HungryVovka&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" alt="HungryVovka's github stats" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=HungryVovka&layout=compact&langs_count=8&theme=vision-friendly-dark"/>
-</a>
-</p>
