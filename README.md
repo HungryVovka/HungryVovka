@@ -120,6 +120,7 @@ Whether you’re here to collaborate, check out my tech stack, or just say ciao,
 ## 💬 Languages
 *   English - C1
 *   Italian - B2
+*   French - A1
 *   Spanish - A1
 *   Russian - native language
 *   <a href="https://www.duolingo.com/profile/HungryVovka?via=share_profile">My Duolingo profile</a>
