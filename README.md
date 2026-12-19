@@ -91,8 +91,8 @@ Whether you’re here to collaborate, check out my tech stack, or just say ciao,
 
 ## 📜 Licenses & certifications 
 * Università per Stranieri di Perugia (UNISTRAPG)
-  + Certificato di conoscenza della lingua italiana di livello B1 (CELI 2) i cittadinanza (2025)
-  + Certificato di conoscenza della Lingua Italiana di Livello B2 CELI 3 (2026)
+  + Certificato di conoscenza della Lingua Italiana di Livello B1 (CELI 2) i cittadinanza (2025)
+  + Certificato di conoscenza della Lingua Italiana di Livello B2 (CELI 3) (2026)
 * Perm National Research Polytechnic University (PNRPU)
   + Attestato di aggiornamento professionale, 1C: Accounting (2017)
 * The Rolling Scopes School (RS School)
